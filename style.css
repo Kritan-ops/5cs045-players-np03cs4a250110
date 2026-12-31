@@ -3,18 +3,7 @@ h1{
 }
 .add{
 	margin-left: 20px ;
-}
 
-}
-.content{
-	justify-content: center;
-	width: 200px;
-	height: 150px;
-	padding: 10px;
-	border: 1px solid black;
-	margin: 20px;
-}
-
-.body {
-	background: blueviolet;
+.body{
+	background-color : blueviolet;
 }
