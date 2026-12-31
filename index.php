@@ -79,5 +79,3 @@ $fetch = $stmt->fetchAll();
 </html>
 
 
-
-/* 'SELECT * FROM player_name , age , INNER JOIN city_id FROM exam_players JOIN exam_cities ON exam_players.cityid = exam_cities.city_id'
